@@ -1,0 +1,13 @@
+﻿strength_rank,team_name,overall_strength_score,overall_league_tier,offense_score,offense_league_tier,defense_score,defense_league_tier,net_score,win_score,shooting_score,ball_movement_score,rebounding_score,turnover_control_score,defensive_activity_score,wins,losses,win_percentage,points_for_per_game,points_against_per_game,point_difference_per_game
+1,Sporting Al Riyadi Beirut,0.948,Elite (this season),1.0,Elite (this season),0.652,Good (this season),1.0,1.0,1.0,1.0,0.278,1.0,1.0,24,1,0.96,105.84,87.32,18.52
+2,Sagesse Al Hekmeh Beirut,0.766,Elite (this season),0.904,Elite (this season),0.441,Average (this season),0.822,0.858,0.582,0.702,1.0,0.865,0.262,21,4,0.84,102.96,90.84,12.12
+3,Antonine,0.654,Good (this season),0.463,Average (this season),0.935,Elite (this season),0.684,0.621,0.391,0.313,0.583,0.784,0.214,16,9,0.64,89.76,82.6,7.16
+4,Central Al Markaziyyah,0.624,Good (this season),0.457,Average (this season),1.0,Elite (this season),0.71,0.621,0.488,0.389,0.583,0.243,0.714,16,9,0.64,89.6,81.52,8.08
+5,Antranik Beirut,0.483,Average (this season),0.313,Weak (this season),0.909,Elite (this season),0.548,0.479,0.244,0.229,0.653,0.189,0.476,13,12,0.52,85.28,83.04,2.24
+6,Hoops Club,0.475,Average (this season),0.261,Weak (this season),0.928,Elite (this season),0.513,0.527,0.016,0.137,0.306,0.351,0.786,14,11,0.56,83.72,82.72,1.0
+7,Beirut Club,0.393,Weak (this season),0.364,Weak (this season),0.564,Good (this season),0.43,0.337,0.296,0.397,0.014,0.324,0.0,10,15,0.4,86.8,88.8,-2.0
+8,Homenetmen Beirut,0.358,Weak (this season),0.623,Good (this season),0.0,Weak (this season),0.384,0.385,0.263,0.198,0.389,0.459,0.381,11,14,0.44,94.56,98.2,-3.64
+9,Chabeb El Batroun,0.311,Weak (this season),0.129,Weak (this season),0.773,Elite (this season),0.331,0.273,0.161,0.0,0.333,0.081,0.31,9,17,0.346,79.77,85.31,-5.54
+10,Nadim Souaid Academy,0.254,Weak (this season),0.32,Weak (this season),0.349,Weak (this season),0.294,0.258,0.152,0.061,0.472,0.0,0.167,8,16,0.333,85.5,92.38,-6.88
+11,Champville,0.128,Weak (this season),0.269,Weak (this season),0.044,Weak (this season),0.11,0.11,0.072,0.183,0.236,0.189,0.262,5,19,0.208,83.96,97.46,-13.5
+12,Tadamon Zouk,0.054,Weak (this season),0.0,Weak (this season),0.289,Weak (this season),0.0,0.0,0.0,0.221,0.0,0.108,0.0,3,23,0.115,75.92,93.38,-17.46

@@ -1,0 +1,133 @@
+﻿team,opponent,games_played,wins,losses,win_percentage,points_for,points_against,point_difference,points_for_per_game,points_against_per_game,point_difference_per_game,home_wins,home_losses,away_wins,away_losses
+Antonine,Tadamon Zouk,2,2,0,1.0,183,103,80,91.5,51.5,40.0,1,0,1,0
+Antonine,Chabeb El Batroun,2,2,0,1.0,191,148,43,95.5,74.0,21.5,1,0,1,0
+Antonine,Central Al Markaziyyah,2,2,0,1.0,174,156,18,87.0,78.0,9.0,1,0,1,0
+Antonine,Beirut Club,2,2,0,1.0,161,151,10,80.5,75.5,5.0,1,0,1,0
+Antonine,Nadim Souaid Academy,2,2,0,1.0,177,167,10,88.5,83.5,5.0,1,0,1,0
+Antonine,Antranik Beirut,5,4,1,0.8,401,377,24,80.2,75.4,4.8,2,1,2,0
+Antonine,Champville,2,1,1,0.5,201,172,29,100.5,86.0,14.5,0,1,1,0
+Antonine,Hoops Club,2,1,1,0.5,157,162,-5,78.5,81.0,-2.5,1,0,0,1
+Antonine,Sagesse Al Hekmeh Beirut,2,0,2,0.0,204,209,-5,102.0,104.5,-2.5,0,1,0,1
+Antonine,Homenetmen Beirut,2,0,2,0.0,198,208,-10,99.0,104.0,-5.0,0,1,0,1
+Antonine,Sporting Al Riyadi Beirut,2,0,2,0.0,197,212,-15,98.5,106.0,-7.5,0,1,0,1
+Antranik Beirut,Champville,2,2,0,1.0,210,151,59,105.0,75.5,29.5,1,0,1,0
+Antranik Beirut,Tadamon Zouk,2,2,0,1.0,203,155,48,101.5,77.5,24.0,1,0,1,0
+Antranik Beirut,Nadim Souaid Academy,2,2,0,1.0,173,149,24,86.5,74.5,12.0,1,0,1,0
+Antranik Beirut,Chabeb El Batroun,2,2,0,1.0,173,156,17,86.5,78.0,8.5,1,0,1,0
+Antranik Beirut,Beirut Club,2,1,1,0.5,148,132,16,74.0,66.0,8.0,1,0,0,1
+Antranik Beirut,Central Al Markaziyyah,2,1,1,0.5,171,168,3,85.5,84.0,1.5,1,0,0,1
+Antranik Beirut,Homenetmen Beirut,2,1,1,0.5,159,160,-1,79.5,80.0,-0.5,0,1,1,0
+Antranik Beirut,Hoops Club,2,1,1,0.5,171,185,-14,85.5,92.5,-7.0,0,1,1,0
+Antranik Beirut,Antonine,5,1,4,0.2,377,401,-24,75.4,80.2,-4.8,0,2,1,2
+Antranik Beirut,Sagesse Al Hekmeh Beirut,2,0,2,0.0,175,204,-29,87.5,102.0,-14.5,0,1,0,1
+Antranik Beirut,Sporting Al Riyadi Beirut,2,0,2,0.0,172,215,-43,86.0,107.5,-21.5,0,1,0,1
+Beirut Club,Tadamon Zouk,2,2,0,1.0,197,144,53,98.5,72.0,26.5,1,0,1,0
+Beirut Club,Champville,2,2,0,1.0,196,157,39,98.0,78.5,19.5,1,0,1,0
+Beirut Club,Homenetmen Beirut,2,1,1,0.5,206,192,14,103.0,96.0,7.0,1,0,0,1
+Beirut Club,Hoops Club,2,1,1,0.5,167,158,9,83.5,79.0,4.5,1,0,0,1
+Beirut Club,Central Al Markaziyyah,2,1,1,0.5,162,154,8,81.0,77.0,4.0,0,1,1,0
+Beirut Club,Nadim Souaid Academy,2,1,1,0.5,190,185,5,95.0,92.5,2.5,0,1,1,0
+Beirut Club,Chabeb El Batroun,2,1,1,0.5,172,170,2,86.0,85.0,1.0,1,0,0,1
+Beirut Club,Antranik Beirut,2,1,1,0.5,132,148,-16,66.0,74.0,-8.0,1,0,0,1
+Beirut Club,Antonine,2,0,2,0.0,151,161,-10,75.5,80.5,-5.0,0,1,0,1
+Beirut Club,Sagesse Al Hekmeh Beirut,2,0,2,0.0,179,199,-20,89.5,99.5,-10.0,0,1,0,1
+Beirut Club,Sporting Al Riyadi Beirut,5,0,5,0.0,418,552,-134,83.6,110.4,-26.8,0,2,0,3
+Central Al Markaziyyah,Nadim Souaid Academy,2,2,0,1.0,205,143,62,102.5,71.5,31.0,1,0,1,0
+Central Al Markaziyyah,Tadamon Zouk,2,2,0,1.0,196,135,61,98.0,67.5,30.5,1,0,1,0
+Central Al Markaziyyah,Champville,2,2,0,1.0,209,155,54,104.5,77.5,27.0,1,0,1,0
+Central Al Markaziyyah,Chabeb El Batroun,2,2,0,1.0,174,147,27,87.0,73.5,13.5,1,0,1,0
+Central Al Markaziyyah,Homenetmen Beirut,2,2,0,1.0,208,190,18,104.0,95.0,9.0,1,0,1,0
+Central Al Markaziyyah,Hoops Club,5,3,2,0.6,433,386,47,86.6,77.2,9.4,1,1,2,1
+Central Al Markaziyyah,Antranik Beirut,2,1,1,0.5,168,171,-3,84.0,85.5,-1.5,1,0,0,1
+Central Al Markaziyyah,Beirut Club,2,1,1,0.5,154,162,-8,77.0,81.0,-4.0,0,1,1,0
+Central Al Markaziyyah,Sagesse Al Hekmeh Beirut,2,1,1,0.5,173,194,-21,86.5,97.0,-10.5,1,0,0,1
+Central Al Markaziyyah,Sporting Al Riyadi Beirut,2,0,2,0.0,164,181,-17,82.0,90.5,-8.5,0,1,0,1
+Central Al Markaziyyah,Antonine,2,0,2,0.0,156,174,-18,78.0,87.0,-9.0,0,1,0,1
+Chabeb El Batroun,Tadamon Zouk,4,4,0,1.0,343,286,57,85.75,71.5,14.25,2,0,2,0
+Chabeb El Batroun,Hoops Club,2,1,1,0.5,150,145,5,75.0,72.5,2.5,0,1,1,0
+Chabeb El Batroun,Homenetmen Beirut,2,1,1,0.5,172,170,2,86.0,85.0,1.0,1,0,0,1
+Chabeb El Batroun,Beirut Club,2,1,1,0.5,170,172,-2,85.0,86.0,-1.0,1,0,0,1
+Chabeb El Batroun,Champville,2,1,1,0.5,176,186,-10,88.0,93.0,-5.0,1,0,0,1
+Chabeb El Batroun,Nadim Souaid Academy,4,1,3,0.25,320,343,-23,80.0,85.75,-5.75,1,1,0,2
+Chabeb El Batroun,Antranik Beirut,2,0,2,0.0,156,173,-17,78.0,86.5,-8.5,0,1,0,1
+Chabeb El Batroun,Central Al Markaziyyah,2,0,2,0.0,147,174,-27,73.5,87.0,-13.5,0,1,0,1
+Chabeb El Batroun,Sporting Al Riyadi Beirut,2,0,2,0.0,145,186,-41,72.5,93.0,-20.5,0,1,0,1
+Chabeb El Batroun,Antonine,2,0,2,0.0,148,191,-43,74.0,95.5,-21.5,0,1,0,1
+Chabeb El Batroun,Sagesse Al Hekmeh Beirut,2,0,2,0.0,147,192,-45,73.5,96.0,-22.5,0,1,0,1
+Champville,Homenetmen Beirut,2,1,1,0.5,213,194,19,106.5,97.0,9.5,1,0,0,1
+Champville,Chabeb El Batroun,2,1,1,0.5,186,176,10,93.0,88.0,5.0,1,0,0,1
+Champville,Nadim Souaid Academy,2,1,1,0.5,187,180,7,93.5,90.0,3.5,1,0,0,1
+Champville,Antonine,2,1,1,0.5,172,201,-29,86.0,100.5,-14.5,0,1,1,0
+Champville,Tadamon Zouk,4,1,3,0.25,326,358,-32,81.5,89.5,-8.0,0,2,1,1
+Champville,Sagesse Al Hekmeh Beirut,2,0,2,0.0,182,209,-27,91.0,104.5,-13.5,0,1,0,1
+Champville,Sporting Al Riyadi Beirut,2,0,2,0.0,170,205,-35,85.0,102.5,-17.5,0,1,0,1
+Champville,Beirut Club,2,0,2,0.0,157,196,-39,78.5,98.0,-19.5,0,1,0,1
+Champville,Central Al Markaziyyah,2,0,2,0.0,155,209,-54,77.5,104.5,-27.0,0,1,0,1
+Champville,Antranik Beirut,2,0,2,0.0,151,210,-59,75.5,105.0,-29.5,0,1,0,1
+Champville,Hoops Club,2,0,2,0.0,116,201,-85,58.0,100.5,-42.5,0,1,0,1
+Homenetmen Beirut,Tadamon Zouk,2,2,0,1.0,194,143,51,97.0,71.5,25.5,1,0,1,0
+Homenetmen Beirut,Antonine,2,2,0,1.0,208,198,10,104.0,99.0,5.0,1,0,1,0
+Homenetmen Beirut,Hoops Club,2,1,1,0.5,177,174,3,88.5,87.0,1.5,1,0,0,1
+Homenetmen Beirut,Antranik Beirut,2,1,1,0.5,160,159,1,80.0,79.5,0.5,0,1,1,0
+Homenetmen Beirut,Chabeb El Batroun,2,1,1,0.5,170,172,-2,85.0,86.0,-1.0,1,0,0,1
+Homenetmen Beirut,Nadim Souaid Academy,2,1,1,0.5,194,196,-2,97.0,98.0,-1.0,1,0,0,1
+Homenetmen Beirut,Beirut Club,2,1,1,0.5,192,206,-14,96.0,103.0,-7.0,1,0,0,1
+Homenetmen Beirut,Champville,2,1,1,0.5,194,213,-19,97.0,106.5,-9.5,1,0,0,1
+Homenetmen Beirut,Sporting Al Riyadi Beirut,2,1,1,0.5,223,243,-20,111.5,121.5,-10.0,1,0,0,1
+Homenetmen Beirut,Central Al Markaziyyah,2,0,2,0.0,190,208,-18,95.0,104.0,-9.0,0,1,0,1
+Homenetmen Beirut,Sagesse Al Hekmeh Beirut,5,0,5,0.0,462,543,-81,92.4,108.6,-16.2,0,2,0,3
+Hoops Club,Champville,2,2,0,1.0,201,116,85,100.5,58.0,42.5,1,0,1,0
+Hoops Club,Tadamon Zouk,2,2,0,1.0,178,136,42,89.0,68.0,21.0,1,0,1,0
+Hoops Club,Nadim Souaid Academy,2,2,0,1.0,176,162,14,88.0,81.0,7.0,1,0,1,0
+Hoops Club,Antranik Beirut,2,1,1,0.5,185,171,14,92.5,85.5,7.0,0,1,1,0
+Hoops Club,Antonine,2,1,1,0.5,162,157,5,81.0,78.5,2.5,1,0,0,1
+Hoops Club,Homenetmen Beirut,2,1,1,0.5,174,177,-3,87.0,88.5,-1.5,1,0,0,1
+Hoops Club,Chabeb El Batroun,2,1,1,0.5,145,150,-5,72.5,75.0,-2.5,0,1,1,0
+Hoops Club,Beirut Club,2,1,1,0.5,158,167,-9,79.0,83.5,-4.5,1,0,0,1
+Hoops Club,Sagesse Al Hekmeh Beirut,2,1,1,0.5,174,191,-17,87.0,95.5,-8.5,0,1,1,0
+Hoops Club,Central Al Markaziyyah,5,2,3,0.4,386,433,-47,77.2,86.6,-9.4,1,2,1,1
+Hoops Club,Sporting Al Riyadi Beirut,2,0,2,0.0,154,208,-54,77.0,104.0,-27.0,0,1,0,1
+Nadim Souaid Academy,Tadamon Zouk,2,2,0,1.0,179,163,16,89.5,81.5,8.0,1,0,1,0
+Nadim Souaid Academy,Chabeb El Batroun,4,3,1,0.75,343,320,23,85.75,80.0,5.75,2,0,1,1
+Nadim Souaid Academy,Homenetmen Beirut,2,1,1,0.5,196,194,2,98.0,97.0,1.0,1,0,0,1
+Nadim Souaid Academy,Beirut Club,2,1,1,0.5,185,190,-5,92.5,95.0,-2.5,0,1,1,0
+Nadim Souaid Academy,Champville,2,1,1,0.5,180,187,-7,90.0,93.5,-3.5,1,0,0,1
+Nadim Souaid Academy,Antonine,2,0,2,0.0,167,177,-10,83.5,88.5,-5.0,0,1,0,1
+Nadim Souaid Academy,Hoops Club,2,0,2,0.0,162,176,-14,81.0,88.0,-7.0,0,1,0,1
+Nadim Souaid Academy,Antranik Beirut,2,0,2,0.0,149,173,-24,74.5,86.5,-12.0,0,1,0,1
+Nadim Souaid Academy,Sporting Al Riyadi Beirut,2,0,2,0.0,170,206,-36,85.0,103.0,-18.0,0,1,0,1
+Nadim Souaid Academy,Sagesse Al Hekmeh Beirut,2,0,2,0.0,178,226,-48,89.0,113.0,-24.0,0,1,0,1
+Nadim Souaid Academy,Central Al Markaziyyah,2,0,2,0.0,143,205,-62,71.5,102.5,-31.0,0,1,0,1
+Sagesse Al Hekmeh Beirut,Homenetmen Beirut,5,5,0,1.0,543,462,81,108.6,92.4,16.2,3,0,2,0
+Sagesse Al Hekmeh Beirut,Nadim Souaid Academy,2,2,0,1.0,226,178,48,113.0,89.0,24.0,1,0,1,0
+Sagesse Al Hekmeh Beirut,Chabeb El Batroun,2,2,0,1.0,192,147,45,96.0,73.5,22.5,1,0,1,0
+Sagesse Al Hekmeh Beirut,Antranik Beirut,2,2,0,1.0,204,175,29,102.0,87.5,14.5,1,0,1,0
+Sagesse Al Hekmeh Beirut,Champville,2,2,0,1.0,209,182,27,104.5,91.0,13.5,1,0,1,0
+Sagesse Al Hekmeh Beirut,Tadamon Zouk,2,2,0,1.0,207,181,26,103.5,90.5,13.0,1,0,1,0
+Sagesse Al Hekmeh Beirut,Beirut Club,2,2,0,1.0,199,179,20,99.5,89.5,10.0,1,0,1,0
+Sagesse Al Hekmeh Beirut,Antonine,2,2,0,1.0,209,204,5,104.5,102.0,2.5,1,0,1,0
+Sagesse Al Hekmeh Beirut,Central Al Markaziyyah,2,1,1,0.5,194,173,21,97.0,86.5,10.5,1,0,0,1
+Sagesse Al Hekmeh Beirut,Hoops Club,2,1,1,0.5,191,174,17,95.5,87.0,8.5,0,1,1,0
+Sagesse Al Hekmeh Beirut,Sporting Al Riyadi Beirut,2,0,2,0.0,200,216,-16,100.0,108.0,-8.0,0,1,0,1
+Sporting Al Riyadi Beirut,Beirut Club,5,5,0,1.0,552,418,134,110.4,83.6,26.8,3,0,2,0
+Sporting Al Riyadi Beirut,Hoops Club,2,2,0,1.0,208,154,54,104.0,77.0,27.0,1,0,1,0
+Sporting Al Riyadi Beirut,Tadamon Zouk,2,2,0,1.0,222,170,52,111.0,85.0,26.0,1,0,1,0
+Sporting Al Riyadi Beirut,Antranik Beirut,2,2,0,1.0,215,172,43,107.5,86.0,21.5,1,0,1,0
+Sporting Al Riyadi Beirut,Chabeb El Batroun,2,2,0,1.0,186,145,41,93.0,72.5,20.5,1,0,1,0
+Sporting Al Riyadi Beirut,Nadim Souaid Academy,2,2,0,1.0,206,170,36,103.0,85.0,18.0,1,0,1,0
+Sporting Al Riyadi Beirut,Champville,2,2,0,1.0,205,170,35,102.5,85.0,17.5,1,0,1,0
+Sporting Al Riyadi Beirut,Central Al Markaziyyah,2,2,0,1.0,181,164,17,90.5,82.0,8.5,1,0,1,0
+Sporting Al Riyadi Beirut,Sagesse Al Hekmeh Beirut,2,2,0,1.0,216,200,16,108.0,100.0,8.0,1,0,1,0
+Sporting Al Riyadi Beirut,Antonine,2,2,0,1.0,212,197,15,106.0,98.5,7.5,1,0,1,0
+Sporting Al Riyadi Beirut,Homenetmen Beirut,2,1,1,0.5,243,223,20,121.5,111.5,10.0,1,0,0,1
+Tadamon Zouk,Champville,4,3,1,0.75,358,326,32,89.5,81.5,8.0,1,1,2,0
+Tadamon Zouk,Nadim Souaid Academy,2,0,2,0.0,163,179,-16,81.5,89.5,-8.0,0,1,0,1
+Tadamon Zouk,Sagesse Al Hekmeh Beirut,2,0,2,0.0,181,207,-26,90.5,103.5,-13.0,0,1,0,1
+Tadamon Zouk,Hoops Club,2,0,2,0.0,136,178,-42,68.0,89.0,-21.0,0,1,0,1
+Tadamon Zouk,Antranik Beirut,2,0,2,0.0,155,203,-48,77.5,101.5,-24.0,0,1,0,1
+Tadamon Zouk,Homenetmen Beirut,2,0,2,0.0,143,194,-51,71.5,97.0,-25.5,0,1,0,1
+Tadamon Zouk,Sporting Al Riyadi Beirut,2,0,2,0.0,170,222,-52,85.0,111.0,-26.0,0,1,0,1
+Tadamon Zouk,Beirut Club,2,0,2,0.0,144,197,-53,72.0,98.5,-26.5,0,1,0,1
+Tadamon Zouk,Chabeb El Batroun,4,0,4,0.0,286,343,-57,71.5,85.75,-14.25,0,2,0,2
+Tadamon Zouk,Central Al Markaziyyah,2,0,2,0.0,135,196,-61,67.5,98.0,-30.5,0,1,0,1
+Tadamon Zouk,Antonine,2,0,2,0.0,103,183,-80,51.5,91.5,-40.0,0,1,0,1

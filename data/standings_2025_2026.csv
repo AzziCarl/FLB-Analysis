@@ -1,0 +1,13 @@
+﻿rank,team,games_played,wins,losses,win_percentage,points_for,points_against,point_difference,points_for_per_game,points_against_per_game,point_difference_per_game,home_wins,home_losses,away_wins,away_losses
+1,Sporting Al Riyadi Beirut,25,24,1,0.96,2646,2183,463,105.84,87.32,18.52,13,0,11,1
+2,Sagesse Al Hekmeh Beirut,25,21,4,0.84,2574,2271,303,102.96,90.84,12.12,11,2,10,2
+3,Central Al Markaziyyah,25,16,9,0.64,2240,2038,202,89.6,81.52,8.08,8,4,8,5
+4,Antonine,25,16,9,0.64,2244,2065,179,89.76,82.6,7.16,8,5,8,4
+5,Hoops Club,25,14,11,0.56,2093,2068,25,83.72,82.72,1.0,7,6,7,5
+6,Antranik Beirut,25,13,12,0.52,2132,2076,56,85.28,83.04,2.24,6,6,7,6
+7,Homenetmen Beirut,25,11,14,0.44,2364,2455,-91,94.56,98.2,-3.64,8,4,3,10
+8,Beirut Club,25,10,15,0.4,2170,2220,-50,86.8,88.8,-2.0,6,6,4,9
+9,Chabeb El Batroun,26,9,17,0.346,2074,2218,-144,79.77,85.31,-5.54,6,7,3,10
+10,Nadim Souaid Academy,24,8,16,0.333,2052,2217,-165,85.5,92.38,-6.88,5,7,3,9
+11,Champville,24,5,19,0.208,2015,2339,-324,83.96,97.46,-13.5,3,9,2,10
+12,Tadamon Zouk,26,3,23,0.115,1974,2428,-454,75.92,93.38,-17.46,1,12,2,11
