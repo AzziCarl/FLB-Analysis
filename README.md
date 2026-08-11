@@ -2,7 +2,7 @@
 
 A full basketball analytics pipeline for the Lebanese Basketball Federation's Division A, built on data scraped directly from RealGM: standings, team power rankings, player efficiency, playing-style profiling, win-correlation analysis, and a statistical player-team fit engine.
 
-**[View the live report](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)**
+**[View the live report](https://azzicarl.github.io/FLB-Analysis/)**
 
 ## What's in the report
 
