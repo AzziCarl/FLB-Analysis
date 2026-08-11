@@ -4,6 +4,13 @@ A full basketball analytics pipeline for the Lebanese Basketball Federation's Di
 
 **[View the live report](https://azzicarl.github.io/FLB-Analysis/)**
 
+## Sample outputs: player writeups
+
+Two narrative writeups generated from the analysis engine's own numbers — fact-checked against the underlying data before publishing:
+
+- [Player to Watch: Christophe Khalil](writeups/player_to_watch_christophe_khalil.docx) — an under-the-radar forward on a non-competing team, surfaced by the fit engine's rebounding and efficiency signals.
+- [The Hidden Gem: Desi Washington](writeups/the_hidden_gem_desi_washington.docx) — the league's assist leader, buried on a losing team, ranked the #1 statistical fit for three different contenders.
+
 ## What's in the report
 
 - League standings, team power rankings, and team strength scores
@@ -57,3 +64,4 @@ python scrape_realgm_boxscores.py
 # ... run remaining build_*.py / rank_*.py scripts in the order above ...
 python generate_html_report.py
 ```
+
